@@ -1,5 +1,7 @@
 # MangaWorld Full Stack Application (SOSE)
 
+**Read online:** [adam-bouafia.github.io/MangaWorld-Full-Stack-Application](https://adam-bouafia.github.io/MangaWorld-Full-Stack-Application/)
+
 ## Architecture Overview
 
 The MangaStore application employs a **microservices architecture** using Spring Boot.
